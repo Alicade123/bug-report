@@ -1,1 +1,1 @@
-# Bug-report-repo
+# Bug report repo
